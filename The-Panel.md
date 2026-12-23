@@ -13,6 +13,7 @@ From top to bottom: what needs attention, what is off duty and why, what is waki
 | **+** | Adds a device |
 | **Set off** | Puts a device off duty by hand, on top of its rule |
 | **Wake** | Puts it back on duty and sets its integration up straight away |
+| **Now** | Sets up a device that is waking up without waiting for the rest of the boot delay |
 | **Turn on** | Switches the plug of a must-stay-on device back on |
 | **Review** | Opens a [suggestion](Suggestions) in the editor |
 | **Holiday mode** | Starts [holiday mode](Holiday-Mode) |

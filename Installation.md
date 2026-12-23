@@ -16,8 +16,8 @@ Off Duty is not in the default catalogue yet, so add it as a custom repository:
 
 ## By hand
 
-1. Download the [`main` branch as a zip](https://github.com/tempus2016/off-duty/archive/refs/heads/main.zip).
-2. Copy its `custom_components/off_duty` folder to `<config>/custom_components/off_duty`.
+1. Download [`off_duty.zip`](https://github.com/tempus2016/off-duty/releases/latest/download/off_duty.zip) from the latest release.
+2. Unpack it into a new folder `<config>/custom_components/off_duty`. The zip has no folder of its own: `manifest.json` must end up directly in `off_duty`.
 3. Restart Home Assistant.
 
 ## Add the integration
@@ -27,6 +27,10 @@ Go to **Settings → Devices & services → Add integration** and choose **Off D
 [![Add Off Duty](https://my.home-assistant.io/badges/config_flow_start.svg)](https://my.home-assistant.io/redirect/config_flow_start/?domain=off_duty)
 
 Next: [Quick start](Quick-Start).
+
+## Updating
+
+The Marketplace offers new versions by itself. Installed by hand, replace the files in the folder with the ones from the new zip. Restart Home Assistant either way. Your rules, settings and log stay.
 
 ## Removing it
 

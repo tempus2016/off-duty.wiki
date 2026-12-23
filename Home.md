@@ -27,4 +27,6 @@ It also does the reverse. Mark a freezer plug or a leak sensor as **must stay on
 
 ## Status
 
-Off Duty is in early development. It has no released version yet and is not in the Marketplace's default catalogue. This wiki describes the `main` branch.
+The latest version is on the [releases page](https://github.com/tempus2016/off-duty/releases), with what changed in it. This wiki describes that version.
+
+Off Duty is not in the Marketplace's default catalogue yet, so you add it as a [custom repository](Installation#from-the-marketplace).
