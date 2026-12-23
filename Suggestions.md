@@ -20,6 +20,8 @@ Power suggestions leave out sensors that measure more than 20 W while the device
 
 Integrations that are [never unloaded](How-It-Works#never-unloaded) are only suggested by label.
 
+Devices that follow another device's rule are not suggested.
+
 ## Many devices at once
 
 Create a label named **Off Duty** and give it to devices from the device list. They all show up as suggestions, so you can give each one a rule.

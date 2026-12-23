@@ -23,7 +23,7 @@ Some devices are marked off duty, while their integration is left alone:
 | Situation | What happens |
 | --- | --- |
 | The integration has only this device | Unloaded while the device is off duty |
-| The integration has several devices | Unloaded only while **all** of them are watched and off duty. Until then they are marked only |
+| The integration has several devices | Unloaded only while **all** of them are off duty. Give each one a rule, or tick [*Include all devices of this integration*](Rules#include-all-devices-of-an-integration) in one of them. Until then they are marked only |
 | The integration is a hub or a core part of Home Assistant | Never unloaded, always marked only |
 | The device is off duty *until it is seen again* | Kept loaded, or it could never be seen |
 

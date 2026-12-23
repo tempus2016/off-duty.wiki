@@ -8,7 +8,7 @@ It is probably [marked only](How-It-Works#marked-only). Open the device and look
 
 | Note | What to do |
 | --- | --- |
-| *Shares its integration with other devices* | Give the other devices of that integration a rule too. It is unloaded only while all of them are off duty |
+| *Shares its integration with other devices* | Open the device and tick **Include all devices of this integration**, or give the other devices a rule too. It is unloaded only while all of them are off duty |
 | *… is never unloaded* | Nothing. Other things depend on that integration |
 | *Kept loaded so it can be seen again* | Choose *Set off* again, with a date or *until I wake it* |
 

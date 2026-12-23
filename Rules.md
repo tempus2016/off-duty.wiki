@@ -67,6 +67,14 @@ Choose **Add a second condition** to combine two conditions:
 
 The second condition can be any of the first six rules. A device set only by hand, or one that must stay on, has no second condition.
 
+## Include all devices of an integration
+
+Some integrations make several devices for one thing. A Bambu Lab printer, for example, has a device for the printer, one for each AMS and one for the external spool. Off Duty unloads an integration only while all its devices are off duty.
+
+Tick **Include all devices of this integration** in the printer's rule, and the devices without a rule of their own follow it. The box is only there when the integration has more devices. It counts for one entry of the integration: a second printer with its own entry is not included.
+
+A device with a rule of its own keeps that rule. One that must stay on keeps the integration loaded.
+
 ## Set off and Wake
 
 You can overrule any rule, from the panel or with an [action](Actions-and-Events):

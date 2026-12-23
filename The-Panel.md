@@ -27,6 +27,7 @@ Tap a device to open its editor.
 The sentence at the top says what the rule does, and what it would do right now. It changes while you edit.
 
 - **Off on purpose** or **Must stay on** decides what kind of device it is. See [Rules](Rules) and [Must stay on](Must-Stay-On).
+- **Include all devices of this integration** makes the other devices of the same integration follow this rule. See [Rules](Rules#include-all-devices-of-an-integration).
 - **More options** has the device's own boot delay. It also says whether Off Duty can unload its integration or only mark the device.
 - **Stop watching** deletes the rule. The device and its entities stay in Home Assistant, and an unloaded integration is set up again.
 
